@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Atlas interactif de la pensée humaine : philosophies, courants, penseurs, filiations et débats de l'Antiquité à aujourd'hui.">
+  <meta name="theme-color" content="#101b2a">
+  <title>Atlas de la pensée humaine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Atlas de la pensée humaine, accueil">
+      <span class="brand-mark">A</span><span>ATLAS <b>DE LA PENSÉE</b></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#chronologie">Chronologie</a><a href="#courants">Courants</a><a href="#reseau">Filiations</a><a href="#themes">Thématiques</a>
+    </nav>
+    <a class="header-cta" href="#mode-emploi">Explorer l'atlas <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-kicker"><span></span> UNE CARTOGRAPHIE INTELLECTUELLE</div>
+      <h1>Les idées ne naissent<br><em>jamais seules.</em></h1>
+      <p class="hero-copy">Un parcours à travers les traditions philosophiques, leurs penseurs, leurs héritages et leurs conflits — de l'Antiquité au monde contemporain.</p>
+      <div class="hero-meta"><span>10 grands thèmes</span><i></i><span>5 traditions géographiques</span><i></i><span>Une histoire en mouvement</span></div>
+      <a class="scroll-link" href="#chronologie">Déployer la chronologie <span>↓</span></a>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-orbit orbit-three"></div>
+    </section>
+
+    <section class="intro-strip" id="mode-emploi">
+      <div><span class="section-index">00 / MODE D'EMPLOI</span><h2>Lire les idées dans le temps.</h2></div>
+      <p>La frise montre la durée approximative des courants. Les points situent des penseurs. Les liens bleus signalent des influences ou des réceptions intellectuelles ; les liens rouges indiquent des désaccords structurants. Ces relations ne supposent pas toujours une rencontre directe.</p>
+    </section>
+
+    <section class="section chronology-section" id="chronologie">
+      <div class="section-heading">
+        <div><span class="section-index">01 / VUE D'ENSEMBLE</span><h2>La grande chronologie</h2></div>
+        <p>Filtrez les traditions, avancez dans le temps et sélectionnez un courant ou un auteur pour en découvrir les repères.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Rechercher un auteur, un courant…" autocomplete="off"></label>
+        <select id="traditionFilter" aria-label="Filtrer par tradition"><option value="all">Toutes les traditions</option><option value="Europe">Europe</option><option value="Asie de l'Est">Asie de l'Est</option><option value="Inde">Inde</option><option value="Monde islamique">Monde islamique</option><option value="Afrique & diasporas">Afrique & diasporas</option></select>
+        <select id="themeFilter" aria-label="Filtrer par thème"><option value="all">Tous les thèmes</option><option value="Métaphysique">Métaphysique</option><option value="Connaissance">Connaissance</option><option value="Éthique">Éthique</option><option value="Politique">Politique</option><option value="Société & pouvoir">Société & pouvoir</option><option value="Science & technique">Science & technique</option><option value="Conscience">Conscience</option></select>
+      </div>
+      <div class="chart-shell">
+        <div class="chart-topline"><span id="periodLabel">De -600 à 2025</span><div class="legend"><span><i class="legend-current"></i> Courant</span><span><i class="legend-influence"></i> Influence / réception</span><span><i class="legend-opposition"></i> Opposition</span></div></div>
+        <div class="chart-scroll"><svg id="timeline" role="img" aria-label="Frise chronologique interactive des courants et penseurs"></svg></div>
+        <div class="time-controls">
+          <button id="back100" class="icon-button" aria-label="Reculer de cent ans">−100</button>
+          <div class="range-wrap"><label for="yearRange">Jusqu'à l'année <strong id="yearValue">2025</strong></label><input id="yearRange" type="range" min="-600" max="2025" value="2025" step="25"></div>
+          <button id="forward100" class="icon-button" aria-label="Avancer de cent ans">+100</button>
+          <button id="play" class="play-button">▶ Lire la frise</button>
+        </div>
+      </div>
+      <div class="detail-panel" id="detailPanel" aria-live="polite">
+        <div class="detail-placeholder"><span>↖</span><div><b>Sélectionnez un élément de la frise</b><p>Une fiche de lecture apparaîtra ici : repères, idées centrales et œuvre de référence.</p></div></div>
+      </div>
+      <div class="chart-note">Repères chronologiques indicatifs. Les périodes des courants se chevauchent et leurs frontières sont poreuses. Les filiations représentent des influences documentées ou des rapprochements historiographiques, non des causalités mécaniques.</div>
+    </section>
+
+    <section class="section" id="courants">
+      <div class="section-heading">
+        <div><span class="section-index">02 / GRANDS ENSEMBLES</span><h2>Courants & traditions</h2></div>
+        <p>Des familles d'idées, des méthodes et des visions du monde qui se transforment au contact les unes des autres.</p>
+      </div>
+      <div class="current-grid" id="currentGrid"></div>
+    </section>
+
+    <section class="section network-section" id="reseau">
+      <div class="section-heading">
+        <div><span class="section-index">03 / HÉRITAGES & CONFLITS</span><h2>Une pensée en réseau</h2></div>
+        <p>Les traditions se construisent aussi par la transmission, la traduction, la critique et la rupture.</p>
+      </div>
+      <div class="network-grid">
+        <article class="network-card"><div class="network-symbol blue">↗</div><span class="eyebrow">TRANSMISSION</span><h3>Influences et réceptions</h3><p>Une idée peut être reprise, transformée ou retournée contre son point de départ. La réception n'est jamais une simple copie.</p><div class="network-example"><b>Exemple</b><span>Platon → néoplatonisme → Augustin → traditions médiévales</span></div></article>
+        <article class="network-card"><div class="network-symbol red">⇄</div><span class="eyebrow">CONTROVERSE</span><h3>Désaccords structurants</h3><p>Les oppositions font avancer les concepts : elles révèlent ce qui est en jeu dans une définition de la vérité, de la liberté ou du pouvoir.</p><div class="network-example"><b>Exemple</b><span>Rationalisme ⇄ empirisme ; libéralisme ⇄ marxisme</span></div></article>
+      </div>
+      <div class="relation-list" id="relationList"></div>
+    </section>
+
+    <section class="section themes-section" id="themes">
+      <div class="section-heading">
+        <div><span class="section-index">04 / DIX PORTES D'ENTRÉE</span><h2>Les questions fondamentales</h2></div>
+        <p>Les grands problèmes philosophiques traversent les époques et se recomposent avec les sciences et les sociétés.</p>
+      </div>
+      <div class="theme-grid">
+        <article><span>01</span><h3>Métaphysique & ontologie</h3><p>Qu'est-ce qui existe ? Qu'est-ce que le réel ?</p></article>
+        <article><span>02</span><h3>Épistémologie</h3><p>Que peut-on connaître, et comment le justifier ?</p></article>
+        <article><span>03</span><h3>Éthique</h3><p>Comment agir ? Qu'est-ce qu'une vie bonne ?</p></article>
+        <article><span>04</span><h3>Politique</h3><p>Qui doit gouverner, au nom de quoi ?</p></article>
+        <article><span>05</span><h3>Logique & raisonnement</h3><p>Qu'est-ce qu'un argument valide ?</p></article>
+        <article><span>06</span><h3>Esthétique & art</h3><p>Qu'est-ce qui fait œuvre, beauté ou expérience esthétique ?</p></article>
+        <article><span>07</span><h3>Science & technique</h3><p>Comment les techniques transforment-elles le monde ?</p></article>
+        <article><span>08</span><h3>Religion & spiritualité</h3><p>Comment penser le sacré, la foi et la raison ?</p></article>
+        <article><span>09</span><h3>Psychologie & conscience</h3><p>Que signifie être un sujet conscient ?</p></article>
+        <article><span>10</span><h3>Société, culture & pouvoir</h3><p>Comment se construisent les normes et les rapports de domination ?</p></article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <span class="section-index">05 / POUR PENSER LE PRÉSENT</span>
+      <h2>Les questions anciennes<br>n'ont pas disparu.</h2>
+      <p>Elles se déplacent : intelligence artificielle, crise écologique, surveillance numérique, transformations du travail, vérité publique, démocratie, inégalités et identité.</p>
+      <div class="closing-tags"><span>IA & responsabilité</span><span>Écologie & vivant</span><span>Libertés & surveillance</span><span>Travail & automatisation</span><span>Vérité & démocratie</span><span>Justice & inégalités</span></div>
+    </section>
+  </main>
+  <footer><span>ATLAS DE LA PENSÉE HUMAINE</span><span>Un outil d'orientation — pas une histoire exhaustive ni définitive de la philosophie.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
